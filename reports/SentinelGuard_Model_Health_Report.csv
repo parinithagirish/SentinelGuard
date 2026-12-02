@@ -1,0 +1,7 @@
+Metric,Value
+ROC-AUC,0.9779
+PR-AUC,0.7792
+Fraud Recall (%),80.0
+False Positive Rate (%),0.0512
+Average Latency (ms),6.9615
+Overall Status,HEALTHY

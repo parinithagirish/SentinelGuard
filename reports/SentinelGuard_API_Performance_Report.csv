@@ -1,0 +1,7 @@
+Metric,Value
+Average Latency (ms),14.6
+Minimum Latency (ms),11.49
+Maximum Latency (ms),33.01
+Median Latency (ms),13.66
+Target Latency (ms),100
+Status,PASS

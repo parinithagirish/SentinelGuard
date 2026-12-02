@@ -1,0 +1,7 @@
+Metric,Value
+ROC-AUC,0.9779
+Average Precision (PR-AUC),0.7792
+Fraud Recall,80.00%
+False Positive Rate,0.0512%
+Fraud Precision,72.38%
+Decision Threshold,0.05

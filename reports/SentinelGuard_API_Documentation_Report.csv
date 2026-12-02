@@ -1,0 +1,5 @@
+Component,Details,Status
+Swagger UI,Interactive API documentation,200 OK
+OpenAPI Schema,API specification,200 OK
+Homepage Endpoint,GET /,Available
+Prediction Endpoint,POST /predict,Available

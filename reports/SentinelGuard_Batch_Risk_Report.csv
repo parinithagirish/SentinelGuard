@@ -1,0 +1,11 @@
+Transaction ID,Fraud Probability (%),Risk Level,Recommended Action
+1,0.02,LOW,Approve
+2,0.02,LOW,Approve
+3,0.01,LOW,Approve
+4,0.01,LOW,Approve
+5,0.0,LOW,Approve
+6,0.0,LOW,Approve
+7,0.01,LOW,Approve
+8,0.23,LOW,Approve
+9,0.1,LOW,Approve
+10,0.01,LOW,Approve

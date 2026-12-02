@@ -1,0 +1,3 @@
+Transaction ID,Fraud Probability (%),Risk Level,Recommended Action,Alert Priority
+102,15.0,MEDIUM,Manual Review,WARNING
+103,85.0,HIGH,Block / Investigate,CRITICAL
